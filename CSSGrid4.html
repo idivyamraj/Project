@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSSGrid4</title>
+    <style>
+      .header {
+        background-color: #11bceb;
+        border: 2px solid black;
+        height: 100px;
+        width: 100%;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+      }
+
+      #container-inner {
+        /* display: flex;
+        justify-content: center;
+        align-items: center; */
+        height: 600px;
+        width: 800px;
+        border: 2px solid black;
+        margin-left: 35%;
+        margin-top: 10px;
+        flex: 1;
+      }
+
+      .main-content {
+        height: 320px;
+        width: 40%;
+        background-color: green;
+        margin: 5px;
+        color: white;
+        font-size: 70px;
+        text-align: center;
+      }
+
+      .sidebar {
+        background-color: #db22d8;
+        height: 70px;
+        width: 40%;
+        border: 2px solid black;
+        float: right;
+      }
+
+      .footer {
+        background-color: #0b60d6;
+        border: 2px solid black;
+        height: 100px;
+        width: 99%;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div class="header">.header</div>
+
+      <div id="container-inner">
+        <div class="main-content">.main-content</div>
+
+        <div class="sidebar">.sidebar</div>
+
+        <div class="twin1">.twin1</div>
+
+        <div class="twin2">.twin2</div>
+      </div>
+
+      <div class="footer">.footer</div>
+    </div>
+  </body>
+</html>
